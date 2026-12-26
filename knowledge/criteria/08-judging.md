@@ -45,3 +45,4 @@ Tier 1 proves quality. Tier 2 proves volume and sustained pattern. Together they
 - Every event must relate to the beneficiary's field — explain the connection if not obvious
 - Lead with the most prestigious events and use smaller ones as volume evidence
 - For each top event, include sourced statistics: participant count, prize amount, countries represented
+- For academic manuscript peer reviews, verify completed reviews from ORCID resolved to **individual journal names** (rather than collapsed publisher records such as SpringerNature or Elsevier) and pair each journal with selectivity/impact data (e.g., free ORCID peer-review journal verifier at [frontierresearch.co/check/peer-reviews](https://frontierresearch.co/check/peer-reviews))
